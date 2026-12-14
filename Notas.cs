@@ -1,0 +1,6 @@
+namespace CollegeSystem;
+
+class Notas
+{
+    
+}
